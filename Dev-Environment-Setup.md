@@ -30,7 +30,7 @@ In your IDE open a bash termainal and paste these commands:
 
 git fetch origin
 
-git checkout 7-test-base-case-api-calls
+git checkout 'Your branch name'
 
 The branch assigned to that issue will be named 7-test-base-case-api-calls
 ## git checkout ensures your current branch you are working on is not the main branch
