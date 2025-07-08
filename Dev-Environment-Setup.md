@@ -38,6 +38,7 @@ git add .
 git commmit -m "Your commit message"
 On your first commit you will run into this message:
 ![Screenshot 2025-07-08 143926](https://github.com/user-attachments/assets/a5b9a713-5b22-4263-bfbe-c5d091fdf1b6)
+
 Simply run the commands stated with your email for the first command and your name for the second
 
 Once that's done run 'git push'
