@@ -27,7 +27,9 @@ Click create a branch and the menu will appear:
 Click create branch
 
 In your IDE open a bash termainal and paste these commands:
+
 git fetch origin
+
 git checkout 7-test-base-case-api-calls
 
 The branch assigned to that issue will be named 7-test-base-case-api-calls
