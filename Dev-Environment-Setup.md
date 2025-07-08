@@ -34,8 +34,11 @@ The branch assigned to that issue will be named 7-test-base-case-api-calls
 ## git checkout ensures your current branch you are working on is not the main branch
 
 Once you completed your work for that issue, run the following commands:
+
 git add .
-git commmit -m "Your commit message"
+
+git commit -m "Your commit message"
+
 On your first commit you will run into this message:
 ![Screenshot 2025-07-08 143926](https://github.com/user-attachments/assets/a5b9a713-5b22-4263-bfbe-c5d091fdf1b6)
 
