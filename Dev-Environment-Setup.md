@@ -8,14 +8,18 @@
 In your VScode, open a bash terminal and paste the command 'git clone https://github.com/Garycheng92/PromptMail.git'
 
 2. Docker Setup
+
 In your root directory of your project, run the command 'docker-compose up --build'
 
 In your browser, visit: http://localhost:3000/ and ensure you see the VITE + React logo, our local front end will be hosted on this port
+
 Also visit: http://localhost:3000/ and confirm you see a message that says 'Backend is running!' this will be our backend port for our local development
 
 If you encounter any error or are finished developing for the day, Press CTRL + C a couple times in the bash terminal where the docker container is running. After exiting the container, paste the command 'docker-compose down -v'
 
 Currently the only dependencies are react and nodejs, if there are any future libraries or tools needed, message the team and we can add it as a dependency to our docker container.
+
+## Any updates made to the front end or back end will automatically be rendered in the local environment. 
 
 ### Git Practices
 For every new issue that is created, create a new branch that addresses that issue for example:
@@ -26,7 +30,7 @@ Click create a branch and the menu will appear:
 
 Click create branch
 
-In your IDE open a bash termainal and paste these commands:
+In your IDE open a bash terminal and paste these commands:
 
 git fetch origin
 
