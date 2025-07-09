@@ -13,7 +13,7 @@ In your root directory of your project, run the command 'docker-compose up --bui
 
 In your browser, visit: http://localhost:3000/ and ensure you see the VITE + React logo, our local front end will be hosted on this port
 
-Also visit: http://localhost:3000/ and confirm you see a message that says 'Backend is running!' this will be our backend port for our local development
+Also visit: http://localhost:5000  and confirm you see a message that says 'Backend is running!' this will be our backend port for our local development
 
 If you encounter any error or are finished developing for the day, Press CTRL + C a couple times in the bash terminal where the docker container is running. After exiting the container, paste the command 'docker-compose down -v'
 
